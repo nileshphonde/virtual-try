@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Palette -->
+    <color name="primary">#7C3AED</color> <!-- Vivid Purple -->
+    <color name="primary_variant">#5B21B6</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="secondary">#10B981</color> <!-- Emerald -->
+    <color name="accent">#F43F5E</color> <!-- Rose -->
+
+    <!-- Background & Surface -->
+    <color name="background">#0F1115</color> <!-- Sleek deep midnight -->
+    <color name="surface">#1A1D24</color>
+    <color name="surface_variant">#232730</color>
+    <color name="card_bg">#181A20</color>
+    <color name="divider">#2A2E39</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_hint">#64748B</color>
+
+    <!-- Upload Zone -->
+    <color name="upload_border">#334155</color>
+    <color name="upload_bg">#13161C</color>
+
+    <!-- Feedback / Status -->
+    <color name="success">#4CAF50</color>
+    <color name="success_bg">#1B3A1C</color>
+    <color name="error">#F44336</color>
+    <color name="error_bg">#3A1B1B</color>
+    <color name="info">#2196F3</color>
+    <color name="info_bg">#1B2D3A</color>
+
+    <!-- Selected State -->
+    <color name="selected_border">@color/primary</color>
+    <color name="unselected_border">#3D3060</color>
+
+    <!-- Garment swatches -->
+    <color name="swatch_red">#E53935</color>
+    <color name="swatch_blue">#1E88E5</color>
+    <color name="swatch_green">#43A047</color>
+    <color name="swatch_black">#212121</color>
+    <color name="swatch_white">#F5F5F5</color>
+    <color name="swatch_pink">#E91E63</color>
+    <color name="swatch_navy">#1A237E</color>
+    <color name="swatch_beige">#D7CCC8</color>
+    <color name="swatch_grey">#757575</color>
+    <color name="swatch_purple">#7C3AED</color>
+    <color name="swatch_brown">#795548</color>
+    <color name="swatch_teal">#00897B</color>
+
+    <!-- Catalog UI -->
+    <color name="chip_selected_bg">#26C084FC</color>
+    <color name="chip_unselected_bg">#1AFFFFFF</color>
+
+    <!-- Legacy -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

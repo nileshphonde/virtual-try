@@ -1,0 +1,3 @@
+# Ignore the TensorFlow Lite model file (large binary)
+# Download separately following MODEL_INSTRUCTIONS.md
+posenet_mobilenet_v1_100_257x257_multi_kpt_stripped.tflite

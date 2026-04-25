@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VirtualTry</string>
+
+    <!-- App Header -->
+    <string name="label_ai_powered">AI-POWERED</string>
+    <string name="label_virtual">Virtual</string>
+    <string name="label_try_on_title">TryOn</string>
+    <string name="app_description">Experience clothes in real-time with AI compositing.</string>
+
+    <!-- Icons -->
+    <string name="icon_camera">📷</string>
+    <string name="icon_cloth">👕</string>
+    <string name="icon_edit">✎</string>
+    <string name="icon_info">ℹ</string>
+    <string name="icon_close">✕</string>
+    <string name="label_new">✨ New</string>
+    <string name="label_watermark">VirtualTryOn</string>
+
+    <!-- Content Descriptions -->
+    <string name="content_desc_user_photo">Your uploaded photo</string>
+    <string name="content_desc_cloth_photo">Your uploaded cloth</string>
+    <string name="content_desc_result_photo">Try-on result</string>
+
+    <!-- Image Upload Module -->
+    <string name="upload_title">Your Photo</string>
+    <string name="upload_hint">Upload a clear, front-facing photo</string>
+    <string name="btn_upload_gallery">Upload Photo</string>
+    <string name="btn_take_photo">Take Photo</string>
+    <string name="photo_uploaded">Photo uploaded successfully</string>
+    <string name="change_photo">Change Photo</string>
+
+    <!-- Cloth Upload -->
+    <string name="cloth_upload_title">Cloth Photo</string>
+    <string name="cloth_upload_hint">Upload a clear photo of the garment</string>
+
+    <!-- Visualization Controls -->
+    <string name="controls_title">Visualization Controls</string>
+    <string name="control_scale">Scale</string>
+    <string name="control_position">Position</string>
+    <string name="control_rotation">Rotation</string>
+    <string name="control_reset">Reset</string>
+
+    <!-- Try-On Button -->
+    <string name="btn_try_on">✨  Try On Now</string>
+    <string name="btn_processing">Processing…</string>
+
+    <!-- Output Display -->
+    <string name="output_title">Your Try-On Result</string>
+    <string name="btn_save">Save to Gallery</string>
+    <string name="btn_share">↗  Share</string>
+    <string name="btn_retake">Try Another</string>
+    <string name="save_success">Image saved to gallery!</string>
+
+    <!-- AI Edit -->
+    <string name="btn_ai_edit">AI Magic Edit</string>
+    <string name="hint_ai_edit">Describe how to change the result (e.g., \"make it a sunset background\")</string>
+
+    <!-- Catalog -->
+    <string name="catalog_title">Select Garment</string>
+    <string name="catalog_hint">Pick a style from our catalog or upload your own</string>
+    <string name="category_all">All</string>
+    <string name="category_tops">Tops</string>
+    <string name="category_jackets">Jackets</string>
+    <string name="category_dresses">Dresses</string>
+    <string name="btn_select_garment">Select</string>
+    <string name="btn_selected_garment">✓ Selected</string>
+    <string name="custom_cloth_title">Or upload your own garment photo</string>
+    <string name="no_garment_selected">No garment selected yet</string>
+
+    <!-- Error / Feedback -->
+    <string name="error_no_photo">Please upload or take a photo first.</string>
+    <string name="error_no_garment">Please select a garment to try on.</string>
+    <string name="error_invalid_file">Invalid file. Please upload a JPG or PNG image.</string>
+    <string name="error_image_too_small">Image is too small. Please use at least 400×400 px.</string>
+    <string name="error_save_failed">Could not save image. Check storage permissions.</string>
+    <string name="error_camera_unavailable">Camera is not available on this device.</string>
+    <string name="info_how_to">1. Upload your photo  •  2. Pick a garment  •  3. Tap Try On!</string>
+    <string name="processing_message">Fitting your garment — please wait…</string>
+</resources>

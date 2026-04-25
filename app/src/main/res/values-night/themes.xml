@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Night theme inherits everything — dark mode is our default -->
+<resources>
+    <style name="Theme.Virtualtry" parent="Base.Theme.Virtualtry" />
+</resources>
